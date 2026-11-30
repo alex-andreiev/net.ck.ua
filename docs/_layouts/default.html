@@ -9,6 +9,7 @@
     {% endif %}
     <meta name="theme-color" content="#f4f6fb" />
     <link rel="stylesheet" href="{{ '/assets/styles.css' | relative_url }}" />
+    <script src="{{ '/assets/analytics.js' | relative_url }}" defer></script>
   </head>
   <body class="{{ page.body_class | default: 'page-card' }}">
     <header class="site-header">
@@ -22,5 +23,6 @@
       </div>
     </header>
     {{ content }}
+    <footer class="container"><p>This publisher website uses Google Analytics 4 to measure visits. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p></footer>
   </body>
 </html>
