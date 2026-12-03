@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{{ page.title }}</title>
+    <link rel="canonical" href="{{ page.url | replace: '/index.html', '/' | absolute_url }}" />
     {% if page.description %}
     <meta name="description" content="{{ page.description }}" />
     {% endif %}
@@ -14,9 +15,9 @@
   <body class="{{ page.body_class | default: 'page-card' }}">
     <header class="site-header">
       <div class="container site-header-inner">
-        <a class="brand" href="index.html">Oleksandr Andreiev</a>
+        <a class="brand" href="{{ '/' | relative_url }}">Oleksandr Andreiev</a>
         <nav class="site-nav" aria-label="Primary">
-          <a href="index.html"{% if page.nav == 'home' %} aria-current="page"{% endif %}>Home</a>
+          <a href="{{ '/' | relative_url }}"{% if page.nav == 'home' %} aria-current="page"{% endif %}>Home</a>
           <a href="about.html"{% if page.nav == 'about' %} aria-current="page"{% endif %}>About</a>
           <a href="privacy-book-reader.html"{% if page.nav == 'privacy' %} aria-current="page"{% endif %}>Privacy Policy</a>
         </nav>
